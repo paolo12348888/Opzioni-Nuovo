@@ -48,7 +48,7 @@ app.add_middleware(
 EULERPOOL_API_KEY = os.environ.get("EULERPOOL_API_KEY")
 FLASHALPHA_API_KEY = os.environ.get("FLASHALPHA_API_KEY")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 BASE_DIR = Path(__file__).parent
 
